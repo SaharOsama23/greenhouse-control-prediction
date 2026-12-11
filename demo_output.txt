@@ -1,0 +1,12 @@
+  0.0 min  fan        ON  100
+  0.0 min  servo      ON  180
+  0.0 min  water_pump ON  100
+  0.0 min  grow_light ON  30
+  8.2 min  fan        OFF 0
+ 12.1 min  water_pump OFF 0
+ 14.0 min  servo      OFF 0
+ 15.0 min  predicted 26.16  actual 26.6361
+ 30.0 min  predicted 26.93  actual 27.1492
+ 50.0 min  predicted 27.46  actual 27.592
+commands: 7
+final: {'temperature': 27.744, 'humidity': 56.3609, 'light_intensity': 64.4982, 'soil_moisture': 42.6274}
